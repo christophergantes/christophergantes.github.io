@@ -1,43 +1,19 @@
 ---
-// import Skill from "../components/Skill.astro";
-import Socials from "../components/Socials.astro";
-import BaseLayout from "../layouts/BaseLayout.astro";
-
-// const skills = [
-//   "Python",
-//   "JavaScript",
-//   "Java",
-//   "Go",
-//   "React",
-//   "Svelte",
-//   "Tailwind",
-//   "Node.js",
-//   "Express",
-//   "FastAPI",
-//   "Flask",
-//   "Spring Boot",
-//   "PyTorch",
-//   "Hugging Face",
-//   "Scikit-learn",
-//   "MLflow",
-//   "Numpy",
-//   "Pandas",
-//   "Matplotlib",
-//   "Docker",
-//   "Git",
-// ];
+import { Image } from "astro:assets";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Socials from "@/components/Socials.astro";
+import polaroidImage from "@/assets/polaroid.jpeg";
 ---
 
-<BaseLayout>
+<BaseLayout pageTitle="Home">
   <header
-    class="flex w-full flex-wrap items-end justify-start gap-12 md:justify-between py-5"
+    class="flex w-full flex-wrap items-end justify-start gap-12 py-5 md:justify-between"
   >
-    <div
-      class="group flex flex-auto min-[850px]:flex-1 lg:max-w-lg xl:max-w-l"
-    >
-      <img
-        src="/photos/polaroid.jpeg"
-        class="w-full flex-auto shadow-md shadow-white transition-transform group-hover:-translate-y-10"
+    <div class="group xl:max-w-l flex flex-auto min-[850px]:flex-1 lg:max-w-lg">
+      <Image
+        src={polaroidImage}
+        alt="image of chris"
+        class="w-full flex-auto transition-transform group-hover:-translate-y-10"
       />
     </div>
     <div class="flex-auto sm:flex-1">

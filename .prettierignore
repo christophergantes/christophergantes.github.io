@@ -9,3 +9,7 @@ coverage
 README.md
 CNAME
 .vscode
+
+.astro/
+.github/
+node_modules/

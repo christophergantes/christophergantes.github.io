@@ -1,12 +1,10 @@
-import js from "@eslint/js";
+import prettier from "eslint-config-prettier";
+import svelte from "eslint-plugin-svelte";
 import eslintPluginAstro from "eslint-plugin-astro";
-import eslintConfigPrettier from "eslint-config-prettier/flat";
 
 export default [
-  js.configs.recommended,
   ...eslintPluginAstro.configs.recommended,
-  eslintConfigPrettier,
-  {
-    rules: {},
-  },
+  { rules: {}, ignores: [".astro", ".github"] },
+  prettier,
+  svelte.configs.prettier,
 ];
